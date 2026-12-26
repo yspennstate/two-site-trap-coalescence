@@ -8,7 +8,7 @@ For coalescing random walks driven by a chain with uniform stationary law, Aldou
 
 ## Files
 
-- `main.tex`, `main.pdf`: the paper.
+- `main.tex`, [`main.pdf`](main.pdf): the paper.
 - `CREDITS.md`: which statements are known and which are new, and whose work they rest on.
 - `checks/check_exact.py`: verifies the identities of Sections 2 and 3 symbolically (SymPy), then for small m and rational epsilon builds the graph, solves the meeting-time equations on all ordered pairs and the coalescing chain on all occupied subsets in exact rational arithmetic, and compares them with the closed forms and with the bounds of Theorem 3.2. Needs Python 3 and SymPy; runs in a few minutes. Its output is in `checks/output.txt`.
 
